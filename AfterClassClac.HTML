@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+    <h1>Simple Calculator</h1>
+    <p>Performs all Operations using JavaScript</p><br>
+    <p id="add">20 + 7</p><br>
+    <p id="sub">20 - 7</p><br>
+    <p id="mul">20 * 7</p><br>
+    <p id="div">20 / 7</p><br>
+    <script>
+        var num1 = 20;
+        var num2 = 7;
+
+        var add = num1 + num2;
+        var sub = num1 - num2;
+        var mul = num1 * num2;
+        var div = num1 / num2;
+
+        document.getElementById("add").innerHTML =
+            "20 + 7 = " + add;
+
+        document.getElementById("sub").innerHTML =
+            "20 - 7 = " + sub;
+
+        document.getElementById("mul").innerHTML =
+            "20 * 7 = " + mul;
+
+        document.getElementById("div").innerHTML =
+            "20 / 7 = " + div;
+
+    </script>
+</body>
+</html>
